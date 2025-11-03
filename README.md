@@ -7,6 +7,8 @@
 
 An intelligent movie recommendation system built with Python and Streamlit that suggests movies based on user preferences using content-based filtering and the TMDB API.
 
+🌐 **Live Preview**: [Try the app here](https://movie-recommendation-788u.onrender.com)
+
 ## 🚀 Features
 
 - Content-based movie recommendations
@@ -91,10 +93,21 @@ The system uses two primary datasets from TMDB:
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 1. Fork the repository
-2. Create your feature branch (\`git checkout -b feature/AmazingFeature\`)
-3. Commit your changes (\`git commit -m 'Add some AmazingFeature'\`)
-4. Push to the branch (\`git push origin feature/AmazingFeature\`)
+2. Create your feature branch 
+```bash
+git checkout -b feature/AmazingFeature
+```
+3. Commit your changes 
+```bash
+git commit -m 'Add some AmazingFeature'
+```
+4. Push to the branch 
+```bash
+git push origin feature/AmazingFeature
+```
 5. Open a Pull Request
+
+For more information refer the [CONTRIBUTING](CONTRIBUTING.md) file for details.
 
 ## 📝 License
 
