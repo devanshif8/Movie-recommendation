@@ -45,7 +45,7 @@ def recommend(movie):
 
 
 # Load data
-movies_dict1 = pickle.load(open("movies_dict1.pkl", "rb"))
+movies_dict1 = pickle.load(open("movies.pkl", "rb"))
 movies = pd.DataFrame(movies_dict1)
 similarity = pickle.load(open("similarity.pkl", "rb"))
 
